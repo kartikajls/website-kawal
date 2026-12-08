@@ -1,0 +1,327 @@
+.gallery {
+    margin-top: 10px;
+    margin-bottom: 50px;
+}
+
+
+.g-gallery {
+    width: 100%;
+    height: 550px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+    overflow: hidden;
+
+    background: #ffffff;
+}
+
+.gallery-container {
+    width: 100%;
+    max-width: 1200px;
+    height: 100%;
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 1;
+    transition: opacity 0.5s ease;
+}
+
+.gallery-item.hidden {
+    width: 0;
+    height: 0;
+    transform: scale(0);
+    pointer-events: none;
+}
+
+/* =========================
+   IMAGE
+========================= */
+
+.gallery-item {
+    position: absolute;
+    overflow: hidden;
+
+    transition:
+        transform 0.9s cubic-bezier(0.22, 1, 0.36, 1),
+        width 0.9s cubic-bezier(0.22, 1, 0.36, 1),
+        height 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+
+    will-change: transform, width, height;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    display: block;
+}
+
+
+/* =========================
+   CENTER IMAGE
+========================= */
+
+.gallery-item.center {
+    width: 480px;
+    height: 520px;
+
+    z-index: 3;
+    opacity: 1;
+
+    transform: translateX(0) scale(1);
+}
+
+
+/* =========================
+   LEFT IMAGE
+========================= */
+
+.gallery-item.left {
+    width: 360px;
+    height: 420px;
+
+    z-index: 2;
+    opacity: 0.8;
+
+    transform: translateX(-280px) scale(0.95);
+}
+
+
+/* =========================
+   RIGHT IMAGE
+========================= */
+
+.gallery-item.right {
+    width: 360px;
+    height: 420px;
+
+    z-index: 2;
+    opacity: 0.8;
+
+    transform: translateX(280px) scale(0.95);
+}
+
+
+/* =========================
+   OVERLAY
+========================= */
+
+.gallery-overlay {
+    position: absolute;
+
+    inset: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: flex-start;
+    align-items: center;
+
+    padding-top: 80px;
+
+    text-align: center;
+
+    color: white;
+
+    background:
+        linear-gradient(to bottom,
+            rgba(0, 0, 0, 0.25),
+            rgba(0, 0, 0, 0.05) 50%,
+            rgba(0, 0, 0, 0.15));
+}
+
+
+
+/* =========================
+   BUTTON
+========================= */
+
+.gallery-btn {
+    position: absolute;
+
+    top: 50%;
+    transform: translateY(-50%);
+
+    z-index: 10;
+
+    border: none;
+    background: transparent;
+
+    font-size: 40px;
+
+    color: #999;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.gallery-btn:hover {
+    color: #555;
+}
+
+/* Mengatur jarak panah  */
+.gallery-btn.prev {
+    position: absolute;
+    left: -500px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.gallery-btn.next {
+    position: absolute;
+    right: -500px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+
+/* TABLET */
+@media screen and (min-width: 668px) and (max-width: 1024px) {
+    .gallery {
+        width: 100%;
+    }
+
+    .g-gallery {
+        width: auto;
+
+    }
+
+    .gallery-overlay {
+        position: absolute;
+        inset: 0;
+
+        display: flex;
+        flex-direction: column;
+
+        justify-content: flex-start;
+        align-items: center;
+
+        padding: 60px 24px 0;
+        box-sizing: border-box;
+
+        text-align: center;
+        color: white;
+
+        background: linear-gradient(to bottom,
+                rgba(0, 0, 0, 0.25),
+                rgba(0, 0, 0, 0.05) 50%,
+                rgba(0, 0, 0, 0.15));
+    }
+
+    /* Tombol panah */
+    .gallery-btn {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+
+        z-index: 10;
+
+        border: none;
+        background: transparent;
+
+        font-size: 36px;
+        color: #999;
+
+        cursor: pointer;
+
+    }
+
+    .gallery-btn.prev {
+        left: 30px;
+        width: 50px;
+    }
+
+    .gallery-btn.next {
+        right: 30px;
+        width: 50px;
+    }
+
+    .gallery-btn:hover {
+        color: #555;
+    }
+
+}
+
+/* HP */
+@media screen and (max-width: 667px) {
+    @media screen and (max-width: 667px) {
+
+        .gallery {
+            width: 100%;
+        }
+
+
+        .g-gallery {
+            width: auto;
+            height: 400px;
+            padding: 8px 8px;
+        }
+
+        .gallery-container {
+            width: 100%;
+            height: 100%;
+
+        }
+
+        /* Gambar tengah */
+        .gallery-item.center {
+            width: 280px;
+            height: 350px;
+
+            transform: translateX(0) scale(1);
+        }
+
+        /* Gambar kiri */
+        .gallery-item.left {
+            width: 200px;
+            height: 300px;
+
+            transform: translateX(-140px) scale(0.85);
+        }
+
+        /* Gambar kanan */
+        .gallery-item.right {
+            width: 200px;
+            height: 300px;
+
+            transform: translateX(140px) scale(0.85);
+        }
+
+        /* Overlay */
+        .gallery-overlay {
+            padding: 40px 15px 0;
+            box-sizing: border-box;
+        }
+
+        .gallery-btn {
+            color: #999;
+        }
+
+        /* Panah navigasi */
+        .gallery-btn {
+            font-size: 30px;
+        }
+
+        .gallery-btn.prev {
+            left: -160px;
+            top: 50%;
+            transform: translateY(-50%);
+
+        }
+
+        .gallery-btn.next {
+            right: -160px;
+            top: 50%;
+            transform: translateY(-50%);
+
+        }
+    }
+}

@@ -1,0 +1,148 @@
+.container-bottom {
+    display: flex;
+    width: auto;
+    padding-bottom: 30px;
+    background-color: #debb85;
+}
+
+
+.b-left {
+    width: 400px;
+    height: auto;
+    text-align: center;
+}
+
+.logo {
+    width: 250px;
+    height: 200px;
+}
+
+.b-home {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.link {
+    display: block;
+    width: auto;
+    margin-bottom: 10px;
+}
+
+.instagram {
+    width: 30px;
+    height: 30px;
+    display: block;
+}
+
+.whatsapp {
+    width: 30px;
+    height: 30px;
+    display: block;
+}
+
+.tiktok {
+    width: 30px;
+    height: 30px;
+    display: block;
+}
+
+.threads {
+    width: 30px;
+    height: 30px;
+    display: block;
+}
+
+
+.b-right {
+    width: auto;
+    height: auto;
+}
+
+.company {
+    width: 300px;
+    height: auto;
+    padding-top: 30px;
+}
+
+.j-company {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.b-company {
+    list-style: none;
+}
+
+.b-company a {
+    text-decoration: none;
+    font-size: 16px;
+    line-height: 2;
+    font-family: "Poppins";
+    color: rgb(11, 11, 11);
+}
+
+/* Tablet */
+@media screen and (min-width: 668px) and (max-width: 1024px) {
+    .container-bottom {
+        width: 100%;
+    }
+
+    .b-right {
+        width: 200px;
+    }
+
+    .j-company {
+        width: 150px;
+        font-size: 22px;
+        font-weight: bold;
+    }
+
+    .company {
+        width: auto;
+        padding-top: 30px;
+    }
+
+    .logo {
+        width: 150px;
+        height: 150px;
+    }
+}
+
+/* HP */
+@media screen and (max-width: 667px) {
+    .container-bottom {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    .b-left {
+        width: auto;
+        height: auto;
+    }
+
+    .b-right {
+        width: 100%;
+        height: auto;
+    }
+
+    .company {
+        font-size: 18px;
+        margin: 0 auto;
+        text-align: center;
+    }
+
+    .logo {
+        width: 150px;
+        height: 150px;
+
+    }
+
+    .link {
+        width: auto;
+        padding-left: 0px;
+    }
+
+
+}

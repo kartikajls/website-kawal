@@ -1,0 +1,192 @@
+#faq {
+    display: block;
+    width: 800px;
+    margin: 0px auto;
+}
+
+/* HEADER */
+
+.faq-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.faq-subtitle {
+    margin-bottom: 10px;
+
+    font-size: 14px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+
+    color: #999;
+}
+
+.faq-header h2 {
+    margin: 0 0 15px;
+
+    font-size: 36px;
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+
+
+
+/* FAQ */
+
+.faq-item {
+    border-bottom: 1px solid #ddd;
+}
+
+/* QUESTION */
+
+.faq-question {
+    width: 100%;
+    padding: 24px 0;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    border: none;
+    background: transparent;
+
+    font-family: inherit;
+    font-size: 17px;
+    font-weight: 400;
+
+    text-align: left;
+    color: #333;
+
+    cursor: pointer;
+}
+
+/* ICON */
+
+.faq-icon {
+    text-align: right;
+    font-size: 25px;
+    font-weight: 300;
+
+    color: #888;
+
+    transition: transform 0.4s ease;
+}
+
+/* ANSWER */
+
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+
+    transition:
+        max-height 0.5s ease,
+        opacity 0.4s ease;
+
+    opacity: 0;
+}
+
+.faq-answer p {
+    margin: 0;
+    padding: 0 50px 25px 0;
+
+    font-size: 15px;
+    line-height: 1.8;
+    text-align: justify;
+
+    color: #777;
+}
+
+/* ACTIVE */
+
+.faq-item.active .faq-answer {
+    opacity: 1;
+}
+
+/* Tablet */
+@media screen and (min-width: 668px) and (max-width: 1024px) {
+    #faq {
+        width: 100%;
+        height: auto;
+    }
+
+    .faq-subtitle {
+        font-size: 12px;
+    }
+
+    .faq-header h2 {
+        width: 100%;
+        font-size: 20px;
+    }
+
+    .faq-list {
+        width: auto;
+    }
+
+    .faq-question {
+        display: flex;
+        width: 100%;
+        height: auto;
+        line-height: 1.5;
+        padding-left: 15px;
+    }
+
+    .faq-icon {
+        width: 20px;
+        padding-right: 15px;
+    }
+
+    span {
+        width: 100%;
+    }
+
+    .faq-answer {
+        width: 100%;
+        padding-left: 15px;
+        padding-right: 15px;
+        width: auto;
+    }
+
+}
+
+/* HP */
+@media screen and (max-width: 667px) {
+    #faq {
+        width: 100%;
+        height: auto;
+    }
+
+    .faq-subtitle {
+        font-size: 12px;
+    }
+
+    .faq-header h2 {
+        font-size: 20px;
+    }
+
+    .faq-list {
+        width: 100%;
+    }
+
+    .faq-question {
+        display: flex;
+        width: 100%;
+        height: auto;
+        line-height: 1.5;
+        padding-left: 15px;
+    }
+
+    .faq-icon {
+        width: 20px;
+        padding-right: 10px;
+    }
+
+    span {
+        width: 100%;
+    }
+
+    .faq-answer {
+        padding-left: 15px;
+        padding-right: 15px;
+        width: auto;
+    }
+}

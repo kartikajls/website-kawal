@@ -1,0 +1,171 @@
+.container-2 {
+    width: auto;
+    padding-left: 100px;
+}
+
+.content-left {
+    display: flex;
+    width: auto;
+    margin-left: 2px;
+    margin-top: 30px;
+}
+
+.content-right {
+    display: flex;
+    width: auto;
+    margin-top: 30px;
+}
+
+.pict-content {
+    width: 320px;
+    height: 550px;
+
+}
+
+.l-container {
+    width: 100%;
+    height: auto;
+}
+
+.r-container {
+    width: 100%;
+    height: auto;
+    padding-right: 100px;
+}
+
+
+.judul-content {
+    width: auto;
+    font-family: "Work Sans";
+    font-size: 60px;
+    font-weight: 200;
+    padding-left: 40px;
+    padding-bottom: 100px;
+}
+
+.text-content {
+    width: 750px;
+    padding-left: 40px;
+    padding-right: 30px;
+    font-family: "Poppins";
+    font-weight: 200;
+    text-align: justify;
+    line-height: 2;
+}
+
+.container-3 {
+    width: auto;
+    padding-left: 70px;
+    padding-right: 50px;
+    margin-bottom: 100px;
+}
+
+
+/* Tablet */
+@media screen and (min-width: 668px) and (max-width: 1024px) {
+    .container-2 {
+        padding-left: 0px;
+        margin-bottom: 20px;
+    }
+
+    .container-3 {
+        padding-left: 0px;
+        padding-right: 0px;
+    }
+
+    .content-left {
+        width: 100%;
+        display: block;
+        margin-left: 0px;
+    }
+
+    .content-right {
+        width: 100%;
+        display: block;
+    }
+
+    .pict-content {
+        width: 100%;
+        height: auto;
+        align-items: center;
+    }
+
+    .l-container {
+        width: 100%;
+        height: auto;
+    }
+
+    .r-container {
+        width: 100%;
+        height: auto;
+        padding-right: 0px;
+    }
+
+    .judul-content {
+        padding-left: 10px;
+        padding-bottom: 15px;
+        font-size: 55px;
+    }
+
+    .text-content {
+        width: auto;
+        text-align: justify;
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+}
+
+
+/* HP */
+@media screen and (max-width: 667px) {
+    .container-2 {
+        padding-left: 0px;
+        margin-bottom: 20px;
+    }
+
+    .container-3 {
+        padding-left: 0px;
+        padding-right: 0px;
+    }
+
+    .content-left {
+        width: 100%;
+        display: block;
+        margin-left: 0px;
+    }
+
+    .content-right {
+        width: 100%;
+        display: block;
+    }
+
+    .pict-content {
+        width: 100%;
+        height: auto;
+        align-items: center;
+    }
+
+    .l-container {
+        width: 100%;
+        height: auto;
+    }
+
+    .r-container {
+        width: 100%;
+        height: auto;
+        padding-right: 0px;
+    }
+
+    .judul-content {
+        padding-left: 10px;
+        padding-bottom: 15px;
+        font-size: 55px;
+    }
+
+    .text-content {
+        width: auto;
+        text-align: justify;
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+}

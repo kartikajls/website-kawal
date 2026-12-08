@@ -1,0 +1,87 @@
+.navbar {
+    width: auto;
+    height: 20px;
+    padding-top: 10px;
+    padding-bottom: 5px;
+    padding-right: 20px;
+    position: absolute;
+    justify-content: right;
+    top: 0;
+    right: 0;
+}
+
+.nav-link {
+    list-style: none;
+    display: flex;
+    gap: 5px;
+}
+
+.nav-link a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-family: "Work Sans";
+    size: 15px;
+    font-weight: 350;
+    padding-left: 10px;
+}
+
+.nav-link a:hover {
+    /* background-color: rgb(247, 247, 247); */
+    color: #0c0c0c;
+    border-radius: 5px;
+}
+
+.container-1 {
+    position: relative;
+    width: 100%;
+}
+
+.pict-main {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.box-text {
+    position: absolute;
+    top: 50%;
+}
+
+.text-overlay {
+    width: auto;
+    text-align: center;
+    font-size: 30px;
+    color: white;
+    font-family: "Antonio";
+    font-weight: 300;
+    letter-spacing: 10px;
+}
+
+.text-overlay-2 {
+    width: auto;
+    text-align: center;
+    font-size: 25px;
+    color: white;
+    font-family: "Montserrat";
+    font-weight: 200;
+    letter-spacing: 1px;
+    padding-top: 5px;
+}
+
+
+/* Tablet */
+@media screen and (min-width: 668px) and (max-width: 1024px) {}
+
+/* HP */
+@media screen and (max-width: 667px) {
+    .text-overlay {
+        font-size: 12px;
+        font-weight: 250;
+        margin-bottom: 5px;
+    }
+
+    .text-overlay-2 {
+        font-size: 10px;
+        font-weight: 250;
+    }
+}

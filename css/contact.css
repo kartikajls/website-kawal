@@ -1,0 +1,117 @@
+.j-contact {
+    height: auto;
+    margin-bottom: 50px;
+
+}
+
+.ket-contact {
+    font-family: "Work Sans";
+    text-align: center;
+    font-weight: 250;
+    margin-top: 10px;
+}
+
+.t-contact {
+    font-size: 20px;
+    font-weight: 600;
+    text-align: left;
+    font-family: "Work Sans";
+    padding-top: 10px;
+    padding-left: 20px;
+}
+
+.p-contact {
+    padding-top: 10px;
+    padding-left: 20px;
+    padding-bottom: 10px;
+    font-family: "Work Sans";
+    font-size: 13px;
+    text-align: left;
+    width: 350px;
+    font-weight: 350;
+}
+
+.card {
+    display: block;
+    border-radius: 10px;
+    border: 1px solid rgb(230, 230, 230);
+    width: 400px;
+    height: 200px;
+    margin: 0 auto;
+    margin-bottom: 50px;
+    padding-top: 10px;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 4px 15px #debb8580;
+}
+
+.img-wa {
+    margin-top: 7px;
+    margin-left: 20px;
+    width: 30px;
+    height: 30px;
+    background-color: #debb85;
+    padding-top: 5px;
+    padding-left: 5px;
+    padding-right: 5px;
+    padding-bottom: 5px;
+    border-radius: 10px;
+}
+
+.contact-wa {
+    background-color: #debb85;
+    width: 220px;
+    text-align: center;
+    margin: 0 auto;
+    border-radius: 10px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+}
+
+.contact-wa a {
+    list-style: none;
+    text-decoration: none;
+    color: black;
+    font-family: "Poppins";
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Tablet */
+@media screen and (min-width: 668px) and (max-width: 1024px) {
+    .card {
+        transition: transform 0.3s ease;
+        margin-bottom: 100%;
+    }
+
+    .card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 4px 15px #debb8580;
+    }
+}
+
+/* HP */
+@media screen and (max-width: 667px) {
+    .j-contact {
+        width: auto;
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .card {
+        width: auto;
+        transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 4px 15px #debb8580;
+    }
+
+    .t-contact {
+        width: auto;
+    }
+}

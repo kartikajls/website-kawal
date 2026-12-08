@@ -1,0 +1,32 @@
+/* Toast Notification */
+
+.toast {
+    position: fixed;
+    top: 25px;
+    right: 25px;
+    z-index: 99999;
+
+    padding: 15px 22px;
+    border-radius: 8px;
+
+    color: white;
+    background: #2e9d65;
+
+    font-size: 14px;
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-15px);
+
+    transition: all 0.3s ease;
+}
+
+.toast.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.toast.error {
+    background: #d9534f;
+}

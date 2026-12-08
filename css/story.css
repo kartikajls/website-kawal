@@ -1,0 +1,74 @@
+.story {
+    margin-top: 30px;
+    width: 100%;
+    height: auto;
+}
+
+.pict-home {
+    margin-top: 20px;
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+}
+
+.pict-story {
+    width: 800px;
+    height: 400px;
+}
+
+.text-story {
+    width: auto;
+    padding-left: 100px;
+    padding-right: 100px;
+    font-family: "Poppins";
+    font-weight: 200;
+    text-align: center;
+    line-height: 2;
+}
+
+/* Tablet */
+@media screen and (min-width: 668px) and (max-width: 1024px) {
+    .pict-story {
+        width: 100%;
+        height: 100%;
+    }
+
+    .text-story {
+        width: auto;
+        text-align: justify;
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+}
+
+/* HP */
+@media screen and (max-width: 667px) {
+    .story h1 {
+        font-size: 18px;
+        font-weight: 250;
+    }
+
+    .story {
+        width: 100%;
+    }
+
+    .story h2 {
+        font-size: 14px;
+        font-weight: 210;
+        padding-top: 10px;
+    }
+
+    .pict-story {
+        width: 100%;
+        height: 100%;
+    }
+
+    .text-story {
+        text-align: justify;
+        width: auto;
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+}

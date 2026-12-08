@@ -1,0 +1,14 @@
+.footer {
+    width: 100%;
+    height: 30px;
+    text-align: center;
+    padding-top: 10px;
+    background-color: #debb85;
+}
+
+/* HP */
+@media screen and (max-width: 667px) {
+    .footer {
+        font-size: 12px;
+    }
+}
